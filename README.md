@@ -1,6 +1,6 @@
 # Grayscale Tokens
 
-Umbrella repo for grayscale systems (neutral, warm, cool, brand).
+Umbrella grayscale system (neutral, warm, cool, brand).
 
 ## Current
 - **Neutral grayscale** (25 → 950)
